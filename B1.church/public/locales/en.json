@@ -12,8 +12,8 @@
     },
     "home": {
       "meta": {
-        "title": "B1 Church - Free Church App & Website Builder | Complete Church Platform",
-        "description": "100% free church management platform with a member app, website builder, digital giving, and check-in. One platform, one database, built by a nonprofit. Free forever."
+        "title": "Free Church Software, Member App & Website | B1.church",
+        "description": "Build a church website, connect members through your own app and manage giving, kids check-in and worship planning with free, open-source church software."
       },
       "hero": {
         "eyebrow": "Free, open-source church software",
@@ -344,7 +344,7 @@
     "faq": {
       "pageTitle": "Frequently Asked",
       "pageTitleHighlight": "Questions",
-      "pageSubtitle": "Everything you need to know about B1.church, the 100% free church management platform.",
+      "pageSubtitle": "Find answers about B1.church’s free church management software, from getting started to managing members, online giving and check-in.",
       "documentTitle": "FAQ - B1.church | Free Church Management Software Questions",
       "items": [
         {
@@ -415,14 +415,14 @@
     },
     "compare": {
       "meta": {
-        "hubTitle": "How B1 compares",
-        "hubDescription": "B1 is the ChMS you start on. People, giving, check-in, website, member app, worship planning. $0 forever. 501(c)(3).",
+        "hubTitle": "Compare Church Management Software | B1.church",
+        "hubDescription": "Compare B1.church with Planning Center, Pushpay, Tithe.ly and Breeze. See pricing and features for giving, check-in, membership and worship planning.",
         "detailTitle": "Free {{competitor}} Alternative | B1.church vs {{competitor}}",
         "descriptions": {
-          "planning-center": "B1 is the whole stack at $0. No module step-up.",
-          "pushpay": "Pushpay is a paid giving platform. B1 includes giving with no platform fee, plus people, check-in, website, and worship planning.",
-          "tithely": "Tithe.ly is a giving company with church software attached. B1 is the ChMS, 100% free including hosting. Giving is included. Stripe nonprofit is 2.2% + $0.30; Tithe.ly \"free\" giving is 2.9% + $0.30.",
-          "breeze": "Breeze is a paid, simple ChMS. People leaving Planning Center name Breeze. B1 is $0 and includes the website, giving with no platform fee, check-in, and worship planning. We import Breeze people."
+          "planning-center": "Compare B1.church and Planning Center for membership, check-in, giving and service planning. See which features are included for free as your church grows.",
+          "pushpay": "Compare Pushpay and B1.church for online giving, payment fees, member communication and church management. See what B1 includes for free.",
+          "tithely": "Compare Tithe.ly and B1.church for online giving, processing fees, church websites and member apps. See what each platform includes.",
+          "breeze": "Compare Breeze and B1.church for member records, giving, kids check-in and worship planning. Learn how to move your Breeze directory to B1."
         }
       },
       "switching": {
@@ -527,7 +527,7 @@
     "churchManagement": {
       "meta": {
         "title": "Free Church Management Software (Including Hosting) | B1.church",
-        "description": "People, giving, check-in, website, member app, and worship planning. One platform. $0 forever."
+        "description": "Manage church membership, attendance, groups and giving in one database. B1 includes check-in, worship planning and hosting at no monthly cost."
       },
       "hero": {
         "title": "Free",

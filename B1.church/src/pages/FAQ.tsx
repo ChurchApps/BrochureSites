@@ -1,5 +1,4 @@
 import { useTranslation } from "react-i18next";
-import { Head } from "vite-react-ssg";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Seo from "@/components/Seo";
@@ -18,7 +17,6 @@ const FAQ = () => {
 
   // Generate FAQ Schema for SEO and AI
   const faqSchema = {
-    "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": faqData.map(item => ({
       "@type": "Question",
@@ -37,10 +35,8 @@ const FAQ = () => {
         title={t("brochure.faq.documentTitle")}
         description={t("brochure.faq.pageSubtitle")}
         breadcrumbs={[{ name: t("brochure.footer.faq"), path: "/faq" }]}
+        jsonLd={faqSchema}
       />
-      <Head>
-        <script id="faq-schema" type="application/ld+json">{JSON.stringify(faqSchema)}</script>
-      </Head>
       <Header />
 
       <main className="container mx-auto px-4 py-24">
@@ -59,12 +55,12 @@ const FAQ = () => {
               <AccordionItem
                 key={index}
                 value={`item-${index}`}
-                className="card-elevated rounded-xl px-6"
+                className="card-elevated rounded-xl px-6 [&>[data-state=closed][role=region]]:hidden"
               >
                 <AccordionTrigger className="text-left text-lg font-semibold py-6 hover:no-underline">
                   {item.question}
                 </AccordionTrigger>
-                <AccordionContent className="text-muted-foreground pb-6 text-base leading-relaxed">
+                <AccordionContent forceMount className="text-muted-foreground pb-6 text-base leading-relaxed">
                   {item.answer}
                 </AccordionContent>
               </AccordionItem>
