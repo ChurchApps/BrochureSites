@@ -44,12 +44,14 @@ export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ chil
 
   const setLang = (newLang: string) => {
     const currentPath = location.pathname.replace(LANG_PATH_REGEX, "") || "/";
-    navigate(`/${newLang}${currentPath}${location.search}`);
+    const target = newLang === "en" && currentPath === "/" ? "/" : `/${newLang}${currentPath}`;
+    navigate(target + location.search + location.hash);
   };
 
   const localePath = (path: string) => {
     // Trailing slash required for static directory-index hosting without rewrite.
     const rel = path.startsWith("/") ? path : "/" + path;
+    if (lang === "en" && rel === "/") return "/";
     const full = `/${lang}${rel}`;
     return full.endsWith("/") ? full : `${full}/`;
   };

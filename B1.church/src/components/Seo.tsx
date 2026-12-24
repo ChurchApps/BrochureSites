@@ -51,6 +51,7 @@ const Seo = ({ title, description, path, breadcrumbs, jsonLd }: SeoProps) => {
   ];
   return (
     <Head>
+      <meta name="robots" content="index, follow, max-image-preview:large" />
       <title>{title}</title>
       <meta name="description" content={description} />
       <link rel="canonical" href={url} />
@@ -61,7 +62,7 @@ const Seo = ({ title, description, path, breadcrumbs, jsonLd }: SeoProps) => {
       <meta property="og:url" content={url} />
       <meta name="twitter:title" content={title} />
       <meta name="twitter:description" content={description} />
-      <script type="application/ld+json">{JSON.stringify({ "@context": "https://schema.org", "@graph": graph })}</script>
+      <script type="application/ld+json">{JSON.stringify({ "@context": "https://schema.org", "@graph": graph }).replace(/</g, "\\u003c")}</script>
     </Head>
   );
 };
