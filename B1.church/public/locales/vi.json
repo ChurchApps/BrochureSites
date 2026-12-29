@@ -502,7 +502,7 @@
           ],
           "pricingB1": "$0 / tháng",
           "pricingCompetitor": "Miễn phí để bắt đầu, sau đó trả phí theo mô-đun",
-          "verdict": "B1 gồm tín hữu, dâng hiến, check-in, website và lập kế hoạch thờ phượng với $0. Không phải nâng cấp mô-đun. Đã bao gồm lưu trữ."
+          "verdict": "B1 gồm tín hữu, dâng hiến, check-in, website và lập kế hoạch thờ phượng với $0. Không phải nâng cấp mô-đun. Đã bao gồm lưu trữ. Hãy tiếp tục dùng Planning Center nếu ban thờ phượng của bạn phụ thuộc vào Services. B1 không kết nối với SongSelect và không thể nhập kế hoạch thờ phượng của bạn."
         },
         "pushpay": {
           "name": "Pushpay",
@@ -551,7 +551,7 @@
         },
         "tithely": {
           "name": "Tithe.ly",
-          "tagline": "Họ giữ chữ miễn phí. Chúng tôi không lấy một đồng.",
+          "tagline": "Dâng hiến miễn phí so với trọn bộ $0",
           "description": "Tithe.ly là công ty dâng hiến có kèm phần mềm hội thánh. B1 là phần mềm quản lý hội thánh miễn phí 100%, kể cả lưu trữ. Đã bao gồm dâng hiến. Stripe dành cho tổ chức phi lợi nhuận là 2,2% + $0.30; dâng hiến \"miễn phí\" của Tithe.ly là 2,9% + $0.30.",
           "features": [
             {
@@ -562,7 +562,7 @@
             {
               "name": "Cơ sở dữ liệu tín hữu",
               "b1": "Đã bao gồm",
-              "competitor": "Phần mềm quản lý trả phí"
+              "competitor": "Cơ bản miễn phí, phần mềm quản lý đầy đủ trả phí"
             },
             {
               "name": "Check-in",
@@ -587,7 +587,7 @@
           ],
           "pricingB1": "$0 / tháng",
           "pricingCompetitor": "Trang dâng hiến miễn phí, phần mềm quản lý trả phí",
-          "verdict": "Tithe.ly bán dâng hiến miễn phí và phần mềm quản lý hội thánh trả phí. B1 là phần mềm hội thánh, đã gồm lưu trữ. Stripe dành cho tổ chức phi lợi nhuận là 2,2% + $0.30 so với dâng hiến \"miễn phí\" của Tithe.ly là 2,9% + $0.30. Không có gói trả phí nào để mở khóa tín hữu, check-in hay website."
+          "verdict": "Tithe.ly bán dâng hiến miễn phí và phần mềm quản lý hội thánh trả phí. B1 là phần mềm hội thánh, đã gồm lưu trữ. Stripe dành cho tổ chức phi lợi nhuận là 2,2% + $0.30 so với dâng hiến \"miễn phí\" của Tithe.ly là 2,9% + $0.30. Không có gói trả phí nào để mở khóa tín hữu, check-in hay website. Chọn Tithe.ly nếu bạn muốn hội thánh có ứng dụng riêng trên các kho ứng dụng."
         },
         "breeze": {
           "name": "Breeze",

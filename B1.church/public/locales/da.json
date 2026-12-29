@@ -502,7 +502,7 @@
           ],
           "pricingB1": "$0 / måned",
           "pricingCompetitor": "Gratis at starte, derefter betalte moduler",
-          "verdict": "B1 er personer, gaver, check-in, hjemmeside og gudstjenesteplanlægning til $0. Intet trin op til flere moduler. Hosting inkluderet."
+          "verdict": "B1 er personer, gaver, check-in, hjemmeside og gudstjenesteplanlægning til $0. Intet trin op til flere moduler. Hosting inkluderet. Bliv hos Planning Center, hvis jeres lovsangsteam er afhængigt af Services. B1 har ingen forbindelse til SongSelect og kan ikke importere jeres gudstjenesteplaner."
         },
         "pushpay": {
           "name": "Pushpay",
@@ -551,7 +551,7 @@
         },
         "tithely": {
           "name": "Tithe.ly",
-          "tagline": "De ejer ordet gratis. Vi tager ikke en andel.",
+          "tagline": "Gratis gaver vs. hele pakken til $0",
           "description": "Tithe.ly er et gavefirma med kirkesoftware på siden. B1 er kirkesystemet, 100 % gratis inklusive hosting. Gaver er inkluderet. Stripe for nonprofit er 2,2 % + $0.30; Tithe.ly's \"gratis\" gaver er 2,9 % + $0.30.",
           "features": [
             {
@@ -562,7 +562,7 @@
             {
               "name": "Persondatabase",
               "b1": "Inkluderet",
-              "competitor": "Betalt kirkesystem"
+              "competitor": "Basis er gratis, fuldt kirkesystem er betalt"
             },
             {
               "name": "Check-in",
@@ -587,7 +587,7 @@
           ],
           "pricingB1": "$0 / måned",
           "pricingCompetitor": "Gratis gaveside, betalt kirkesystem",
-          "verdict": "Tithe.ly sælger gratis gaver og et betalt kirkesystem. B1 er kirkesoftwaren, inklusive hosting. Stripe for nonprofit er 2,2 % + $0.30 mod Tithe.ly's \"gratis\" til 2,9 % + $0.30. Intet betalt niveau for at låse op for personer, check-in eller hjemmesiden."
+          "verdict": "Tithe.ly sælger gratis gaver og et betalt kirkesystem. B1 er kirkesoftwaren, inklusive hosting. Stripe for nonprofit er 2,2 % + $0.30 mod Tithe.ly's \"gratis\" til 2,9 % + $0.30. Intet betalt niveau for at låse op for personer, check-in eller hjemmesiden. Vælg Tithe.ly, hvis I vil have kirkens egen app i appbutikkerne."
         },
         "breeze": {
           "name": "Breeze",

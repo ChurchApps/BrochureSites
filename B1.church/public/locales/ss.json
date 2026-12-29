@@ -502,7 +502,7 @@
           ],
           "pricingB1": "$0 / inyanga",
           "pricingCompetitor": "Mahhala kucala, bese emamodyuli lakhokhelwako",
-          "verdict": "I-B1 bantfu, kupha, ku-check-in, iwebhusayithi, nekuhlela kwekukhonta nge-$0. Kute kunyuka kwemamodyuli. Kubanjiswa kufakiwe."
+          "verdict": "I-B1 bantfu, kupha, ku-check-in, iwebhusayithi, nekuhlela kwekukhonta nge-$0. Kute kunyuka kwemamodyuli. Kubanjiswa kufakiwe. Hlala ne-Planning Center uma licembu lakho lekukhonta letsembele ku-Services. I-B1 ayixhumani ne-SongSelect futsi ayikhoni kungenisa tinhlelo takho tetinkonzo."
         },
         "pushpay": {
           "name": "Pushpay",
@@ -551,7 +551,7 @@
         },
         "tithely": {
           "name": "Tithe.ly",
-          "tagline": "Bona banemagama lamahhala. Thina asisiti sabelo.",
+          "tagline": "Kupha kwamahhala noma yonkhe inkundla nge-$0",
           "description": "I-Tithe.ly yinkampani yekupha lenayo i-software yelibandla lengetelelwe. I-B1 yi-ChMS, yamahhala ngco 100% kufaka kubanjiswa. Kupha kufakiwe. I-Stripe yeminyango lengenzi inzuzo i-2.2% + $0.30; kupha \"kwamahhala\" kwe-Tithe.ly kuyi-2.9% + $0.30.",
           "features": [
             {
@@ -562,7 +562,7 @@
             {
               "name": "Kudathabhesi yebantfu",
               "b1": "Kufakiwe",
-              "competitor": "I-ChMS lekhokhelwako"
+              "competitor": "Lokusisekelo kumahhala, i-ChMS lephelele iyakhokhelwa"
             },
             {
               "name": "Ku-check-in",
@@ -587,7 +587,7 @@
           ],
           "pricingB1": "$0 / inyanga",
           "pricingCompetitor": "Likhasi lekupha lamahhala, i-ChMS lekhokhelwako",
-          "verdict": "I-Tithe.ly itsengisa kupha kwamahhala ne-ChMS lekhokhelwako. I-B1 yi-software yelibandla, kufaka kubanjiswa. I-Stripe yeminyango lengenzi inzuzo i-2.2% + $0.30 kuyilwa ne-Tithe.ly \"yamahhala\" nge-2.9% + $0.30. Kute libanga lekukhokha lekuvula bantfu, ku-check-in, noma iwebhusayithi."
+          "verdict": "I-Tithe.ly itsengisa kupha kwamahhala ne-ChMS lekhokhelwako. I-B1 yi-software yelibandla, kufaka kubanjiswa. I-Stripe yeminyango lengenzi inzuzo i-2.2% + $0.30 kuyilwa ne-Tithe.ly \"yamahhala\" nge-2.9% + $0.30. Kute libanga lekukhokha lekuvula bantfu, ku-check-in, noma iwebhusayithi. Khetsa i-Tithe.ly uma ufuna i-app yelibandla lakho kuma-app store."
         },
         "breeze": {
           "name": "Breeze",

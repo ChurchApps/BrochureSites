@@ -502,7 +502,7 @@
           ],
           "pricingB1": "$0 / měsíc",
           "pricingCompetitor": "Start zdarma, pak placené moduly",
-          "verdict": "B1 jsou lidé, dary, check-in, web a plánování bohoslužeb za $0. Bez přechodu na vyšší moduly. Hosting v ceně."
+          "verdict": "B1 jsou lidé, dary, check-in, web a plánování bohoslužeb za $0. Bez přechodu na vyšší moduly. Hosting v ceně. Zůstaňte u Planning Center, pokud váš tým chval spoléhá na Services. B1 se nepropojuje se SongSelect a neumí importovat vaše plány bohoslužeb."
         },
         "pushpay": {
           "name": "Pushpay",
@@ -551,7 +551,7 @@
         },
         "tithely": {
           "name": "Tithe.ly",
-          "tagline": "Oni vlastní slovo zdarma. My si nebereme provizi.",
+          "tagline": "Bezplatné dary vs. celý balík za $0",
           "description": "Tithe.ly je firma zaměřená na dary s přidaným sborovým softwarem. B1 je ChMS 100% zdarma včetně hostingu. Dary jsou součástí. Stripe pro neziskovky je 2,2 % + $0.30; „bezplatné“ dary Tithe.ly jsou 2,9 % + $0.30.",
           "features": [
             {
@@ -562,7 +562,7 @@
             {
               "name": "Databáze lidí",
               "b1": "Součástí",
-              "competitor": "Placený ChMS"
+              "competitor": "Základ zdarma, plný ChMS placený"
             },
             {
               "name": "Check-in",
@@ -587,7 +587,7 @@
           ],
           "pricingB1": "$0 / měsíc",
           "pricingCompetitor": "Bezplatná stránka darů, placený ChMS",
-          "verdict": "Tithe.ly prodává bezplatné dary a placený ChMS. B1 je sborový software včetně hostingu. Stripe pro neziskovky je 2,2 % + $0.30 oproti „bezplatným“ darům Tithe.ly za 2,9 % + $0.30. Žádný placený tarif pro odemčení lidí, check-inu ani webu."
+          "verdict": "Tithe.ly prodává bezplatné dary a placený ChMS. B1 je sborový software včetně hostingu. Stripe pro neziskovky je 2,2 % + $0.30 oproti „bezplatným“ darům Tithe.ly za 2,9 % + $0.30. Žádný placený tarif pro odemčení lidí, check-inu ani webu. Zvolte Tithe.ly, pokud chcete vlastní aplikaci svého sboru v obchodech s aplikacemi."
         },
         "breeze": {
           "name": "Breeze",

@@ -502,7 +502,7 @@
           ],
           "pricingB1": "$0 / mese",
           "pricingCompetitor": "Gratis all'inizio, poi moduli a pagamento",
-          "verdict": "B1 è persone, donazioni, check-in, sito web e pianificazione dei culti a $0. Nessun costo aggiuntivo per modulo. Hosting incluso."
+          "verdict": "B1 è persone, donazioni, check-in, sito web e pianificazione dei culti a $0. Nessun costo aggiuntivo per modulo. Hosting incluso. Resta con Planning Center se il tuo gruppo di lode si affida a Services. B1 non si collega a SongSelect e non può importare i tuoi piani dei culti."
         },
         "pushpay": {
           "name": "Pushpay",
@@ -551,7 +551,7 @@
         },
         "tithely": {
           "name": "Tithe.ly",
-          "tagline": "Loro si prendono la parola gratis. Noi non prendiamo commissioni.",
+          "tagline": "Donazioni gratuite vs tutto il pacchetto a $0",
           "description": "Tithe.ly è un'azienda di donazioni con un software per chiese in aggiunta. B1 è il ChMS, gratuito al 100% hosting incluso. Le donazioni sono incluse. Stripe no profit è 2,2% + $0.30; le donazioni \"gratuite\" di Tithe.ly sono 2,9% + $0.30.",
           "features": [
             {
@@ -562,7 +562,7 @@
             {
               "name": "Database delle persone",
               "b1": "Incluso",
-              "competitor": "ChMS a pagamento"
+              "competitor": "Base gratuita, ChMS completo a pagamento"
             },
             {
               "name": "Check-in",
@@ -587,7 +587,7 @@
           ],
           "pricingB1": "$0 / mese",
           "pricingCompetitor": "Pagina di donazioni gratuita, ChMS a pagamento",
-          "verdict": "Tithe.ly vende donazioni gratuite e un ChMS a pagamento. B1 è il software per la chiesa, hosting incluso. Stripe no profit è 2,2% + $0.30 contro il \"gratuito\" di Tithe.ly al 2,9% + $0.30. Nessun livello a pagamento per sbloccare persone, check-in o sito web."
+          "verdict": "Tithe.ly vende donazioni gratuite e un ChMS a pagamento. B1 è il software per la chiesa, hosting incluso. Stripe no profit è 2,2% + $0.30 contro il \"gratuito\" di Tithe.ly al 2,9% + $0.30. Nessun livello a pagamento per sbloccare persone, check-in o sito web. Scegli Tithe.ly se vuoi un'app della tua chiesa negli store."
         },
         "breeze": {
           "name": "Breeze",

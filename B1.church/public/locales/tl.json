@@ -502,7 +502,7 @@
           ],
           "pricingB1": "$0 / buwan",
           "pricingCompetitor": "Libre sa simula, saka bayad na mga module",
-          "verdict": "Ang B1 ay mga tao, pagbibigay, check-in, website, at pagpaplano ng pagsamba sa halagang $0. Walang module na kailangang i-upgrade. Kasama ang hosting."
+          "verdict": "Ang B1 ay mga tao, pagbibigay, check-in, website, at pagpaplano ng pagsamba sa halagang $0. Walang module na kailangang i-upgrade. Kasama ang hosting. Manatili sa Planning Center kung umaasa sa Services ang inyong worship team. Hindi kumokonekta ang B1 sa SongSelect at hindi nito mai-import ang inyong mga plano ng pagsamba."
         },
         "pushpay": {
           "name": "Pushpay",
@@ -551,7 +551,7 @@
         },
         "tithely": {
           "name": "Tithe.ly",
-          "tagline": "Sila ang may-ari ng salitang libre. Hindi kami kumukuha ng bahagi.",
+          "tagline": "Libreng pagbibigay vs ang buong stack sa halagang $0",
           "description": "Ang Tithe.ly ay kumpanya sa pagbibigay na may kasamang church software. Ang B1 ay ChMS na 100% libre, kasama ang hosting. Kasama ang pagbibigay. Ang Stripe nonprofit ay 2.2% + $0.30; ang \"libreng\" pagbibigay ng Tithe.ly ay 2.9% + $0.30.",
           "features": [
             {
@@ -562,7 +562,7 @@
             {
               "name": "Database ng mga tao",
               "b1": "Kasama",
-              "competitor": "Bayad na ChMS"
+              "competitor": "Libre ang basic, bayad ang buong ChMS"
             },
             {
               "name": "Check-in",
@@ -587,7 +587,7 @@
           ],
           "pricingB1": "$0 / buwan",
           "pricingCompetitor": "Libreng giving page, bayad na ChMS",
-          "verdict": "Nagbebenta ang Tithe.ly ng libreng pagbibigay at bayad na ChMS. Ang B1 ay church software na kasama ang hosting. Ang Stripe nonprofit ay 2.2% + $0.30 kumpara sa \"libre\" ng Tithe.ly na 2.9% + $0.30. Walang bayad na tier para ma-unlock ang mga tao, check-in, o ang website."
+          "verdict": "Nagbebenta ang Tithe.ly ng libreng pagbibigay at bayad na ChMS. Ang B1 ay church software na kasama ang hosting. Ang Stripe nonprofit ay 2.2% + $0.30 kumpara sa \"libre\" ng Tithe.ly na 2.9% + $0.30. Walang bayad na tier para ma-unlock ang mga tao, check-in, o ang website. Piliin ang Tithe.ly kung gusto ninyo ng sariling app ng inyong simbahan sa mga app store."
         },
         "breeze": {
           "name": "Breeze",

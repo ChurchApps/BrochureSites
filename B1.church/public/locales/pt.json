@@ -502,7 +502,7 @@
           ],
           "pricingB1": "$0 / mês",
           "pricingCompetitor": "Grátis para começar, depois módulos pagos",
-          "verdict": "O B1 é pessoas, ofertas, check-in, site e planejamento de cultos por $0. Sem pagar a mais por módulos. Hospedagem inclusa."
+          "verdict": "O B1 é pessoas, ofertas, check-in, site e planejamento de cultos por $0. Sem pagar a mais por módulos. Hospedagem inclusa. Fique com o Planning Center se a sua equipe de louvor depende do Services. O B1 não se conecta ao SongSelect e não consegue importar os seus planos de culto."
         },
         "pushpay": {
           "name": "Pushpay",
@@ -551,7 +551,7 @@
         },
         "tithely": {
           "name": "Tithe.ly",
-          "tagline": "Eles são donos da palavra grátis. Nós não ficamos com uma parte.",
+          "tagline": "Ofertas gratuitas vs o pacote completo por $0",
           "description": "A Tithe.ly é uma empresa de ofertas com um software de igreja acoplado. O B1 é o ChMS, 100% gratuito, com hospedagem inclusa. As ofertas estão incluídas. A Stripe para entidades sem fins lucrativos cobra 2,2% + $0.30; as ofertas \"gratuitas\" da Tithe.ly cobram 2,9% + $0.30.",
           "features": [
             {
@@ -562,7 +562,7 @@
             {
               "name": "Banco de dados de pessoas",
               "b1": "Incluído",
-              "competitor": "ChMS pago"
+              "competitor": "Básico gratuito, ChMS completo pago"
             },
             {
               "name": "Check-in",
@@ -587,7 +587,7 @@
           ],
           "pricingB1": "$0 / mês",
           "pricingCompetitor": "Página de ofertas grátis, ChMS pago",
-          "verdict": "A Tithe.ly vende ofertas gratuitas e um ChMS pago. O B1 é o software de igreja, com hospedagem inclusa. A Stripe para entidades sem fins lucrativos cobra 2,2% + $0.30, contra 2,9% + $0.30 das ofertas \"gratuitas\" da Tithe.ly. Sem plano pago para liberar pessoas, check-in ou o site."
+          "verdict": "A Tithe.ly vende ofertas gratuitas e um ChMS pago. O B1 é o software de igreja, com hospedagem inclusa. A Stripe para entidades sem fins lucrativos cobra 2,2% + $0.30, contra 2,9% + $0.30 das ofertas \"gratuitas\" da Tithe.ly. Sem plano pago para liberar pessoas, check-in ou o site. Escolha a Tithe.ly se quiser um aplicativo próprio da sua igreja nas lojas de aplicativos."
         },
         "breeze": {
           "name": "Breeze",

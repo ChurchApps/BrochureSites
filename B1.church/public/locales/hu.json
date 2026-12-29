@@ -502,7 +502,7 @@
           ],
           "pricingB1": "$0 / hó",
           "pricingCompetitor": "Ingyenes kezdés, utána fizetős modulok",
-          "verdict": "A B1 az emberek, az adakozás, a check-in, a weboldal és az istentisztelet-tervezés egy helyen, $0-ért. Nincsenek modulfelárak. A tárhely benne van."
+          "verdict": "A B1 az emberek, az adakozás, a check-in, a weboldal és az istentisztelet-tervezés egy helyen, $0-ért. Nincsenek modulfelárak. A tárhely benne van. Maradjon a Planning Centernél, ha a dicsőítő csapata a Servicesre épít. A B1 nem kapcsolódik a SongSelecthez, és nem tudja importálni az istentiszteleti terveit."
         },
         "pushpay": {
           "name": "Pushpay",
@@ -551,7 +551,7 @@
         },
         "tithely": {
           "name": "Tithe.ly",
-          "tagline": "Ők sajátították ki az „ingyenes” szót. Mi nem veszünk le belőle semmit.",
+          "tagline": "Ingyenes adakozás vagy a teljes csomag $0-ért",
           "description": "A Tithe.ly adakozási cég, gyülekezeti szoftverrel kiegészítve. A B1 maga a gyülekezetkezelő szoftver, 100%-ban ingyenes, tárhellyel együtt. Az adakozás benne van. A Stripe nonprofit díja 2,2% + $0.30; a Tithe.ly „ingyenes” adakozása 2,9% + $0.30.",
           "features": [
             {
@@ -562,7 +562,7 @@
             {
               "name": "Személyek adatbázisa",
               "b1": "Tartalmazza",
-              "competitor": "Fizetős gyülekezetkezelés"
+              "competitor": "Az alap ingyenes, a teljes gyülekezetkezelés fizetős"
             },
             {
               "name": "Check-in",
@@ -587,7 +587,7 @@
           ],
           "pricingB1": "$0 / hó",
           "pricingCompetitor": "Ingyenes adakozási oldal, fizetős gyülekezetkezelés",
-          "verdict": "A Tithe.ly ingyenes adakozást és fizetős gyülekezetkezelést árul. A B1 a gyülekezeti szoftver, tárhellyel együtt. A Stripe nonprofit díja 2,2% + $0.30, szemben a Tithe.ly „ingyenes” 2,9% + $0.30 díjával. Nincs fizetős szint, amely feloldaná az embereket, a check-int vagy a weboldalt."
+          "verdict": "A Tithe.ly ingyenes adakozást és fizetős gyülekezetkezelést árul. A B1 a gyülekezeti szoftver, tárhellyel együtt. A Stripe nonprofit díja 2,2% + $0.30, szemben a Tithe.ly „ingyenes” 2,9% + $0.30 díjával. Nincs fizetős szint, amely feloldaná az embereket, a check-int vagy a weboldalt. Válassza a Tithe.ly-t, ha a gyülekezet saját alkalmazását szeretné az alkalmazásboltokban."
         },
         "breeze": {
           "name": "Breeze",
