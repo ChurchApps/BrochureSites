@@ -502,7 +502,7 @@
           ],
           "pricingB1": "$0 / maand",
           "pricingCompetitor": "Gratis om te starten, daarna betaalde modules",
-          "verdict": "B1 is mensen, geven, check-in, website en eredienstplanning voor $0. Geen extra kosten per module. Hosting inbegrepen."
+          "verdict": "B1 is mensen, geven, check-in, website en eredienstplanning voor $0. Geen extra kosten per module. Hosting inbegrepen. Blijf bij Planning Center als je aanbiddingsteam op Services leunt. B1 heeft geen koppeling met SongSelect en kan je dienstplannen niet importeren."
         },
         "pushpay": {
           "name": "Pushpay",
@@ -551,7 +551,7 @@
         },
         "tithely": {
           "name": "Tithe.ly",
-          "tagline": "Zij claimen het woord gratis. Wij nemen geen deel van je giften.",
+          "tagline": "Gratis geven versus het hele pakket voor $0",
           "description": "Tithe.ly is een gevenbedrijf met kerksoftware erbij. B1 is het ChMS, 100% gratis inclusief hosting. Geven is inbegrepen. Stripe non-profit is 2.2% + $0.30; Tithe.ly \"gratis\" geven is 2.9% + $0.30.",
           "features": [
             {
@@ -562,7 +562,7 @@
             {
               "name": "Ledendatabase",
               "b1": "Inbegrepen",
-              "competitor": "Betaald ChMS"
+              "competitor": "Basis gratis, volledig ChMS betaald"
             },
             {
               "name": "Check-in",
@@ -587,7 +587,7 @@
           ],
           "pricingB1": "$0 / maand",
           "pricingCompetitor": "Gratis gevenpagina, betaald ChMS",
-          "verdict": "Tithe.ly verkoopt gratis geven en een betaald ChMS. B1 is de kerksoftware, inclusief hosting. Stripe non-profit is 2.2% + $0.30 tegenover Tithe.ly \"gratis\" met 2.9% + $0.30. Geen betaald niveau nodig om mensen, check-in of de website te ontgrendelen."
+          "verdict": "Tithe.ly verkoopt gratis geven en een betaald ChMS. B1 is de kerksoftware, inclusief hosting. Stripe non-profit is 2.2% + $0.30 tegenover Tithe.ly \"gratis\" met 2.9% + $0.30. Geen betaald niveau nodig om mensen, check-in of de website te ontgrendelen. Kies Tithe.ly als je een eigen app van je kerk in de appstores wilt."
         },
         "breeze": {
           "name": "Breeze",

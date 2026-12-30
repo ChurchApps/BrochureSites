@@ -502,7 +502,7 @@
           ],
           "pricingB1": "$0 / kk",
           "pricingCompetitor": "Aloitus ilmaiseksi, sitten maksulliset moduulit",
-          "verdict": "B1 sisältää henkilöt, lahjoitukset, sisäänkirjauksen, verkkosivut ja jumalanpalvelusten suunnittelun hintaan $0. Ei moduulikohtaisia lisämaksuja. Palvelinpalvelu mukana."
+          "verdict": "B1 sisältää henkilöt, lahjoitukset, sisäänkirjauksen, verkkosivut ja jumalanpalvelusten suunnittelun hintaan $0. Ei moduulikohtaisia lisämaksuja. Palvelinpalvelu mukana. Pysy Planning Centerissä, jos ylistystiiminne on riippuvainen Services-sovelluksesta. B1 ei yhdisty SongSelectiin eikä voi tuoda jumalanpalvelussuunnitelmianne."
         },
         "pushpay": {
           "name": "Pushpay",
@@ -551,7 +551,7 @@
         },
         "tithely": {
           "name": "Tithe.ly",
-          "tagline": "He omistavat sanan ilmainen. Me emme ota osuutta.",
+          "tagline": "Ilmaiset lahjoitukset vs. koko paketti hintaan $0",
           "description": "Tithe.ly on lahjoitusyritys, jolla on seurakuntaohjelmisto liitteenä. B1 on seurakuntaohjelmisto, 100 % ilmainen palvelinpalvelu mukaan lukien. Lahjoitukset sisältyvät. Stripen voittoa tavoittelemattomien hinta on 2.2% + $0.30; Tithe.lyn \"ilmaiset\" lahjoitukset maksavat 2.9% + $0.30.",
           "features": [
             {
@@ -562,7 +562,7 @@
             {
               "name": "Henkilötietokanta",
               "b1": "Sisältyy",
-              "competitor": "Maksullinen seurakuntaohjelmisto"
+              "competitor": "Perustoiminnot ilmaisia, koko ohjelmisto maksullinen"
             },
             {
               "name": "Sisäänkirjaus",
@@ -587,7 +587,7 @@
           ],
           "pricingB1": "$0 / kk",
           "pricingCompetitor": "Ilmainen lahjoitussivu, maksullinen seurakuntaohjelmisto",
-          "verdict": "Tithe.ly myy ilmaisia lahjoituksia ja maksullista seurakuntaohjelmistoa. B1 on seurakuntaohjelmisto palvelinpalvelu mukana. Stripen voittoa tavoittelemattomien hinta on 2.2% + $0.30, Tithe.lyn \"ilmaisten\" lahjoitusten 2.9% + $0.30. Ei maksullista tasoa, jolla avataan henkilöt, sisäänkirjaus tai verkkosivut."
+          "verdict": "Tithe.ly myy ilmaisia lahjoituksia ja maksullista seurakuntaohjelmistoa. B1 on seurakuntaohjelmisto palvelinpalvelu mukana. Stripen voittoa tavoittelemattomien hinta on 2.2% + $0.30, Tithe.lyn \"ilmaisten\" lahjoitusten 2.9% + $0.30. Ei maksullista tasoa, jolla avataan henkilöt, sisäänkirjaus tai verkkosivut. Valitse Tithe.ly, jos haluat seurakunnallesi oman sovelluksen sovelluskauppoihin."
         },
         "breeze": {
           "name": "Breeze",

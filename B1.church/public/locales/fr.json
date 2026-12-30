@@ -502,7 +502,7 @@
           ],
           "pricingB1": "$0 / mois",
           "pricingCompetitor": "Gratuit au départ, puis modules payants",
-          "verdict": "B1 réunit personnes, dons, enregistrement des présences, site web et planification des cultes à $0. Pas de palier par module. Hébergement inclus."
+          "verdict": "B1 réunit personnes, dons, enregistrement des présences, site web et planification des cultes à $0. Pas de palier par module. Hébergement inclus. Restez chez Planning Center si votre équipe de louange s'appuie sur Services. B1 ne se connecte pas à SongSelect et ne peut pas importer vos plans de culte."
         },
         "pushpay": {
           "name": "Pushpay",
@@ -551,7 +551,7 @@
         },
         "tithely": {
           "name": "Tithe.ly",
-          "tagline": "Ils se sont approprié le mot gratuit. Nous, nous ne prélevons rien.",
+          "tagline": "Dons gratuits contre la solution complète à $0",
           "description": "Tithe.ly est une entreprise de dons avec un logiciel d'église en complément. B1 est le logiciel de gestion d'église, 100 % gratuit, hébergement compris. Les dons sont inclus. Stripe pour les organisations à but non lucratif, c'est 2,2 % + $0.30 ; les dons « gratuits » de Tithe.ly, c'est 2,9 % + $0.30.",
           "features": [
             {
@@ -562,7 +562,7 @@
             {
               "name": "Base de données des personnes",
               "b1": "Inclus",
-              "competitor": "Gestion d'église payante"
+              "competitor": "Base gratuite, gestion d'église complète payante"
             },
             {
               "name": "Enregistrement des présences",
@@ -587,7 +587,7 @@
           ],
           "pricingB1": "$0 / mois",
           "pricingCompetitor": "Page de dons gratuite, gestion d'église payante",
-          "verdict": "Tithe.ly vend des dons gratuits et un logiciel de gestion d'église payant. B1 est le logiciel d'église, hébergement compris. Stripe à but non lucratif, c'est 2,2 % + $0.30 contre 2,9 % + $0.30 pour le « gratuit » de Tithe.ly. Aucune offre payante à débloquer pour les personnes, l'enregistrement des présences ou le site web."
+          "verdict": "Tithe.ly vend des dons gratuits et un logiciel de gestion d'église payant. B1 est le logiciel d'église, hébergement compris. Stripe à but non lucratif, c'est 2,2 % + $0.30 contre 2,9 % + $0.30 pour le « gratuit » de Tithe.ly. Aucune offre payante à débloquer pour les personnes, l'enregistrement des présences ou le site web. Choisissez Tithe.ly si vous voulez une application propre à votre église dans les boutiques d'applications."
         },
         "breeze": {
           "name": "Breeze",

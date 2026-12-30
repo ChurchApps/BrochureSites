@@ -502,7 +502,7 @@
           ],
           "pricingB1": "$0 / bulan",
           "pricingCompetitor": "Gratis di awal, lalu modul berbayar",
-          "verdict": "B1 mencakup data jemaat, persembahan, check-in, situs web, dan perencanaan ibadah seharga $0. Tanpa tambahan biaya per modul. Hosting termasuk."
+          "verdict": "B1 mencakup data jemaat, persembahan, check-in, situs web, dan perencanaan ibadah seharga $0. Tanpa tambahan biaya per modul. Hosting termasuk. Tetaplah dengan Planning Center jika tim pujian Anda bergantung pada Services. B1 tidak terhubung ke SongSelect dan tidak dapat mengimpor rencana ibadah Anda."
         },
         "pushpay": {
           "name": "Pushpay",
@@ -551,7 +551,7 @@
         },
         "tithely": {
           "name": "Tithe.ly",
-          "tagline": "Mereka memakai kata gratis. Kami tidak mengambil potongan.",
+          "tagline": "Persembahan gratis vs paket lengkap seharga $0",
           "description": "Tithe.ly adalah perusahaan persembahan dengan perangkat lunak gereja sebagai tambahan. B1 adalah ChMS yang 100% gratis termasuk hosting. Persembahan sudah termasuk. Stripe nirlaba 2,2% + $0.30; persembahan \"gratis\" Tithe.ly 2,9% + $0.30.",
           "features": [
             {
@@ -562,7 +562,7 @@
             {
               "name": "Basis data jemaat",
               "b1": "Termasuk",
-              "competitor": "ChMS berbayar"
+              "competitor": "Dasar gratis, ChMS lengkap berbayar"
             },
             {
               "name": "Check-in",
@@ -587,7 +587,7 @@
           ],
           "pricingB1": "$0 / bulan",
           "pricingCompetitor": "Halaman persembahan gratis, ChMS berbayar",
-          "verdict": "Tithe.ly menjual persembahan gratis dan ChMS berbayar. B1 adalah perangkat lunak gereja, termasuk hosting. Stripe nirlaba 2,2% + $0.30 dibandingkan Tithe.ly \"gratis\" 2,9% + $0.30. Tanpa paket berbayar untuk membuka data jemaat, check-in, atau situs web."
+          "verdict": "Tithe.ly menjual persembahan gratis dan ChMS berbayar. B1 adalah perangkat lunak gereja, termasuk hosting. Stripe nirlaba 2,2% + $0.30 dibandingkan Tithe.ly \"gratis\" 2,9% + $0.30. Tanpa paket berbayar untuk membuka data jemaat, check-in, atau situs web. Pilih Tithe.ly jika Anda menginginkan aplikasi milik gereja Anda sendiri di toko aplikasi."
         },
         "breeze": {
           "name": "Breeze",

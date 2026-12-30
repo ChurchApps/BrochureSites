@@ -502,7 +502,7 @@
           ],
           "pricingB1": "$0 / Monat",
           "pricingCompetitor": "Zum Start kostenlos, danach kostenpflichtige Module",
-          "verdict": "B1 bietet Personen, Spenden, Check-in, Website und Gottesdienstplanung für $0. Kein Aufpreis pro Modul. Hosting inklusive."
+          "verdict": "B1 bietet Personen, Spenden, Check-in, Website und Gottesdienstplanung für $0. Kein Aufpreis pro Modul. Hosting inklusive. Bleiben Sie bei Planning Center, wenn Ihr Lobpreisteam auf Services angewiesen ist. B1 hat keine Verbindung zu SongSelect und kann Ihre Gottesdienstpläne nicht importieren."
         },
         "pushpay": {
           "name": "Pushpay",
@@ -551,7 +551,7 @@
         },
         "tithely": {
           "name": "Tithe.ly",
-          "tagline": "Sie besetzen das Wort „kostenlos“. Wir kassieren keinen Anteil.",
+          "tagline": "Kostenlose Spenden vs. das ganze Paket für $0",
           "description": "Tithe.ly ist ein Spendenanbieter mit angehängter Gemeindesoftware. B1 ist die Gemeindeverwaltung, 100 % kostenlos inklusive Hosting. Spenden sind enthalten. Stripe für Non-Profits kostet 2.2% + $0.30; die „kostenlosen“ Spenden von Tithe.ly 2.9% + $0.30.",
           "features": [
             {
@@ -562,7 +562,7 @@
             {
               "name": "Personendatenbank",
               "b1": "Enthalten",
-              "competitor": "Kostenpflichtige Gemeindeverwaltung"
+              "competitor": "Basis kostenlos, volle Gemeindeverwaltung kostenpflichtig"
             },
             {
               "name": "Check-in",
@@ -587,7 +587,7 @@
           ],
           "pricingB1": "$0 / Monat",
           "pricingCompetitor": "Kostenlose Spendenseite, kostenpflichtige Gemeindeverwaltung",
-          "verdict": "Tithe.ly verkauft kostenlose Spenden und eine kostenpflichtige Gemeindeverwaltung. B1 ist die Gemeindesoftware, inklusive Hosting. Stripe für Non-Profits kostet 2.2% + $0.30, die „kostenlosen“ Spenden von Tithe.ly 2.9% + $0.30. Keine kostenpflichtige Stufe, um Personen, Check-in oder die Website freizuschalten."
+          "verdict": "Tithe.ly verkauft kostenlose Spenden und eine kostenpflichtige Gemeindeverwaltung. B1 ist die Gemeindesoftware, inklusive Hosting. Stripe für Non-Profits kostet 2.2% + $0.30, die „kostenlosen“ Spenden von Tithe.ly 2.9% + $0.30. Keine kostenpflichtige Stufe, um Personen, Check-in oder die Website freizuschalten. Wählen Sie Tithe.ly, wenn Sie eine eigene App Ihrer Gemeinde in den App-Stores wollen."
         },
         "breeze": {
           "name": "Breeze",

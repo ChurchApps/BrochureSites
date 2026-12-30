@@ -502,7 +502,7 @@
           ],
           "pricingB1": "$0 / månad",
           "pricingCompetitor": "Gratis att börja, sedan betalda moduler",
-          "verdict": "B1 är personer, gåvor, incheckning, webbplats och gudstjänstplanering för $0. Ingen modultrappa. Webbhotell ingår."
+          "verdict": "B1 är personer, gåvor, incheckning, webbplats och gudstjänstplanering för $0. Ingen modultrappa. Webbhotell ingår. Stanna hos Planning Center om ert lovsångsteam är beroende av Services. B1 ansluter inte till SongSelect och kan inte importera era gudstjänstplaner."
         },
         "pushpay": {
           "name": "Pushpay",
@@ -551,7 +551,7 @@
         },
         "tithely": {
           "name": "Tithe.ly",
-          "tagline": "De äger ordet gratis. Vi tar ingen andel.",
+          "tagline": "Gratis gåvor eller hela paketet för $0",
           "description": "Tithe.ly är ett givarföretag med församlingsprogram som tillägg. B1 är församlingssystemet, 100 % gratis inklusive webbhotell. Gåvor ingår. Stripe för ideella kostar 2,2 % + $0.30; Tithe.ly:s \"gratis\" gåvor kostar 2,9 % + $0.30.",
           "features": [
             {
@@ -562,7 +562,7 @@
             {
               "name": "Personregister",
               "b1": "Ingår",
-              "competitor": "Betalt församlingssystem"
+              "competitor": "Grunderna är gratis, hela församlingssystemet kostar"
             },
             {
               "name": "Incheckning",
@@ -587,7 +587,7 @@
           ],
           "pricingB1": "$0 / månad",
           "pricingCompetitor": "Gratis givarsida, betalt församlingssystem",
-          "verdict": "Tithe.ly säljer gratis gåvor och ett betalt församlingssystem. B1 är församlingsprogrammet, inklusive webbhotell. Stripe för ideella kostar 2,2 % + $0.30 mot Tithe.ly:s \"gratis\" på 2,9 % + $0.30. Ingen betald nivå för att låsa upp personer, incheckning eller webbplatsen."
+          "verdict": "Tithe.ly säljer gratis gåvor och ett betalt församlingssystem. B1 är församlingsprogrammet, inklusive webbhotell. Stripe för ideella kostar 2,2 % + $0.30 mot Tithe.ly:s \"gratis\" på 2,9 % + $0.30. Ingen betald nivå för att låsa upp personer, incheckning eller webbplatsen. Välj Tithe.ly om du vill ha församlingens egen app i appbutikerna."
         },
         "breeze": {
           "name": "Breeze",

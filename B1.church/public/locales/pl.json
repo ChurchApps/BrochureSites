@@ -502,7 +502,7 @@
           ],
           "pricingB1": "$0 / miesiąc",
           "pricingCompetitor": "Darmowy start, potem płatne moduły",
-          "verdict": "B1 to osoby, darowizny, check-in, strona internetowa i planowanie nabożeństw za $0. Bez dopłat za moduły. Hosting w cenie."
+          "verdict": "B1 to osoby, darowizny, check-in, strona internetowa i planowanie nabożeństw za $0. Bez dopłat za moduły. Hosting w cenie. Zostań przy Planning Center, jeśli Twój zespół uwielbienia polega na Services. B1 nie łączy się z SongSelect i nie potrafi zaimportować planów nabożeństw."
         },
         "pushpay": {
           "name": "Pushpay",
@@ -551,7 +551,7 @@
         },
         "tithely": {
           "name": "Tithe.ly",
-          "tagline": "Oni mają monopol na słowo „darmowe”. My nie pobieramy prowizji.",
+          "tagline": "Darmowe darowizny kontra cały pakiet za $0",
           "description": "Tithe.ly to firma od darowizn z dołączonym oprogramowaniem dla kościoła. B1 to system ChMS, w 100% darmowy, z hostingiem. Darowizny są w zestawie. Stripe dla organizacji non-profit to 2,2% + $0.30; „darmowe” darowizny Tithe.ly to 2,9% + $0.30.",
           "features": [
             {
@@ -562,7 +562,7 @@
             {
               "name": "Baza osób",
               "b1": "W zestawie",
-              "competitor": "Płatny ChMS"
+              "competitor": "Podstawy za darmo, pełny ChMS płatny"
             },
             {
               "name": "Check-in",
@@ -587,7 +587,7 @@
           ],
           "pricingB1": "$0 / miesiąc",
           "pricingCompetitor": "Darmowa strona darowizn, płatny ChMS",
-          "verdict": "Tithe.ly sprzedaje darmowe darowizny i płatny ChMS. B1 to oprogramowanie dla kościoła, z hostingiem. Stripe dla non-profit to 2,2% + $0.30, a „darmowe” Tithe.ly to 2,9% + $0.30. Żadnego płatnego planu, by odblokować osoby, check-in czy stronę internetową."
+          "verdict": "Tithe.ly sprzedaje darmowe darowizny i płatny ChMS. B1 to oprogramowanie dla kościoła, z hostingiem. Stripe dla non-profit to 2,2% + $0.30, a „darmowe” Tithe.ly to 2,9% + $0.30. Żadnego płatnego planu, by odblokować osoby, check-in czy stronę internetową. Wybierz Tithe.ly, jeśli chcesz mieć własną aplikację swojego kościoła w sklepach z aplikacjami."
         },
         "breeze": {
           "name": "Breeze",

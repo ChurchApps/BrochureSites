@@ -502,7 +502,7 @@
           ],
           "pricingB1": "$0 / mėn.",
           "pricingCompetitor": "Nemokama pradžia, vėliau mokami moduliai",
-          "verdict": "B1 – tai žmonės, aukojimas, registracija, svetainė ir pamaldų planavimas už $0. Jokių papildomų modulių kainų. Talpinimas įtrauktas."
+          "verdict": "B1 – tai žmonės, aukojimas, registracija, svetainė ir pamaldų planavimas už $0. Jokių papildomų modulių kainų. Talpinimas įtrauktas. Likite su Planning Center, jei jūsų šlovinimo komanda remiasi Services. B1 nesijungia su SongSelect ir negali importuoti jūsų pamaldų planų."
         },
         "pushpay": {
           "name": "Pushpay",
@@ -551,7 +551,7 @@
         },
         "tithely": {
           "name": "Tithe.ly",
-          "tagline": "Jie pasisavino žodį „nemokama“. Mes neimame dalies.",
+          "tagline": "Nemokamas aukojimas prieš visą rinkinį už $0",
           "description": "Tithe.ly yra aukojimo bendrovė, prie kurios pridėta bažnyčios programinė įranga. B1 yra bažnyčios valdymo sistema, 100% nemokama, įskaitant talpinimą. Aukojimas įtrauktas. Stripe ne pelno organizacijoms: 2.2% + $0.30; Tithe.ly „nemokamas“ aukojimas: 2.9% + $0.30.",
           "features": [
             {
@@ -562,7 +562,7 @@
             {
               "name": "Žmonių duomenų bazė",
               "b1": "Įtraukta",
-              "competitor": "Mokama valdymo sistema"
+              "competitor": "Pagrindinės funkcijos nemokamos, visa valdymo sistema mokama"
             },
             {
               "name": "Registracija",
@@ -587,7 +587,7 @@
           ],
           "pricingB1": "$0 / mėn.",
           "pricingCompetitor": "Nemokamas aukojimo puslapis, mokama valdymo sistema",
-          "verdict": "Tithe.ly parduoda nemokamą aukojimą ir mokamą bažnyčios valdymo sistemą. B1 yra bažnyčios programinė įranga su talpinimu. Stripe ne pelno organizacijoms – 2.2% + $0.30, o Tithe.ly „nemokamas“ – 2.9% + $0.30. Nereikia mokamo plano, kad atrakintumėte žmones, registraciją ar svetainę."
+          "verdict": "Tithe.ly parduoda nemokamą aukojimą ir mokamą bažnyčios valdymo sistemą. B1 yra bažnyčios programinė įranga su talpinimu. Stripe ne pelno organizacijoms – 2.2% + $0.30, o Tithe.ly „nemokamas“ – 2.9% + $0.30. Nereikia mokamo plano, kad atrakintumėte žmones, registraciją ar svetainę. Rinkitės Tithe.ly, jei norite savo bažnyčios programėlės programėlių parduotuvėse."
         },
         "breeze": {
           "name": "Breeze",

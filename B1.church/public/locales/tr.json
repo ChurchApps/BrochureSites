@@ -502,7 +502,7 @@
           ],
           "pricingB1": "$0 / ay",
           "pricingCompetitor": "Başlangıç ücretsiz, sonra ücretli modüller",
-          "verdict": "B1, kişiler, bağış, check-in, web sitesi ve ibadet planlamayı $0 olarak sunar. Modül yükseltmesi yok. Barındırma dahil."
+          "verdict": "B1, kişiler, bağış, check-in, web sitesi ve ibadet planlamayı $0 olarak sunar. Modül yükseltmesi yok. Barındırma dahil. Tapınma ekibiniz Services'a dayanıyorsa Planning Center'da kalın. B1, SongSelect'e bağlanmaz ve ibadet planlarınızı içe aktaramaz."
         },
         "pushpay": {
           "name": "Pushpay",
@@ -551,7 +551,7 @@
         },
         "tithely": {
           "name": "Tithe.ly",
-          "tagline": "\"Ücretsiz\" kelimesi onların. Biz pay almıyoruz.",
+          "tagline": "Ücretsiz bağış, karşısında tüm paket $0",
           "description": "Tithe.ly, kilise yazılımı da sunan bir bağış şirketidir. B1, barındırma dahil %100 ücretsiz bir ChMS'tir. Bağış dahildir. Stripe kâr amacı gütmeyen oranı %2,2 + $0.30; Tithe.ly \"ücretsiz\" bağış oranı %2,9 + $0.30.",
           "features": [
             {
@@ -562,7 +562,7 @@
             {
               "name": "Kişi veritabanı",
               "b1": "Dahil",
-              "competitor": "Ücretli ChMS"
+              "competitor": "Temel özellikler ücretsiz, tam ChMS ücretli"
             },
             {
               "name": "Check-in",
@@ -587,7 +587,7 @@
           ],
           "pricingB1": "$0 / ay",
           "pricingCompetitor": "Ücretsiz bağış sayfası, ücretli ChMS",
-          "verdict": "Tithe.ly ücretsiz bağış ve ücretli ChMS satar. B1, barındırma dahil kilise yazılımıdır. Stripe kâr amacı gütmeyen oranı %2,2 + $0.30, Tithe.ly \"ücretsiz\" oranı ise %2,9 + $0.30. Kişileri, check-in'i veya web sitesini açmak için ücretli kademe yok."
+          "verdict": "Tithe.ly ücretsiz bağış ve ücretli ChMS satar. B1, barındırma dahil kilise yazılımıdır. Stripe kâr amacı gütmeyen oranı %2,2 + $0.30, Tithe.ly \"ücretsiz\" oranı ise %2,9 + $0.30. Kişileri, check-in'i veya web sitesini açmak için ücretli kademe yok. Uygulama mağazalarında kilisenize ait bir uygulama istiyorsanız Tithe.ly'yi seçin."
         },
         "breeze": {
           "name": "Breeze",

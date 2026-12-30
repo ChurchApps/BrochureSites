@@ -502,7 +502,7 @@
           ],
           "pricingB1": "$0 / mes",
           "pricingCompetitor": "Gratis para empezar, luego módulos de pago",
-          "verdict": "B1 es personas, ofrendas, check-in, sitio web y planificación de cultos por $0. Sin pagar más por módulo. Hosting incluido."
+          "verdict": "B1 es personas, ofrendas, check-in, sitio web y planificación de cultos por $0. Sin pagar más por módulo. Hosting incluido. Quédate con Planning Center si tu equipo de alabanza depende de Services. B1 no se conecta con SongSelect ni puede importar tus planes de culto."
         },
         "pushpay": {
           "name": "Pushpay",
@@ -551,7 +551,7 @@
         },
         "tithely": {
           "name": "Tithe.ly",
-          "tagline": "Ellos se adueñaron de la palabra gratis. Nosotros no nos quedamos con una parte.",
+          "tagline": "Ofrendas gratis vs. todo el paquete por $0",
           "description": "Tithe.ly es una empresa de ofrendas con software para iglesias añadido. B1 es el sistema de gestión de iglesias, 100 % gratis con hosting incluido. Las ofrendas están incluidas. Stripe para organizaciones sin fines de lucro cobra 2.2% + $0.30; las ofrendas \"gratis\" de Tithe.ly cobran 2.9% + $0.30.",
           "features": [
             {
@@ -562,7 +562,7 @@
             {
               "name": "Base de datos de personas",
               "b1": "Incluido",
-              "competitor": "Sistema de gestión de pago"
+              "competitor": "Básico gratis, sistema completo de pago"
             },
             {
               "name": "Check-in",
@@ -587,7 +587,7 @@
           ],
           "pricingB1": "$0 / mes",
           "pricingCompetitor": "Página de ofrendas gratis, gestión de pago",
-          "verdict": "Tithe.ly vende ofrendas gratis y un sistema de gestión de iglesias de pago. B1 es el software para la iglesia, con hosting incluido. Stripe para organizaciones sin fines de lucro cobra 2.2% + $0.30 frente al 2.9% + $0.30 de las ofrendas \"gratis\" de Tithe.ly. Sin plan de pago para desbloquear personas, check-in ni el sitio web."
+          "verdict": "Tithe.ly vende ofrendas gratis y un sistema de gestión de iglesias de pago. B1 es el software para la iglesia, con hosting incluido. Stripe para organizaciones sin fines de lucro cobra 2.2% + $0.30 frente al 2.9% + $0.30 de las ofrendas \"gratis\" de Tithe.ly. Sin plan de pago para desbloquear personas, check-in ni el sitio web. Elige Tithe.ly si quieres que tu iglesia tenga su propia app en las tiendas de aplicaciones."
         },
         "breeze": {
           "name": "Breeze",

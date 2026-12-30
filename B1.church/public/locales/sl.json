@@ -502,7 +502,7 @@
           ],
           "pricingB1": "$0 / mesec",
           "pricingCompetitor": "Brezplačen začetek, nato plačljivi moduli",
-          "verdict": "B1 so ljudje, darovanje, prijava na srečanja, spletna stran in načrtovanje bogoslužij za $0. Brez doplačil za module. Gostovanje vključeno."
+          "verdict": "B1 so ljudje, darovanje, prijava na srečanja, spletna stran in načrtovanje bogoslužij za $0. Brez doplačil za module. Gostovanje vključeno. Ostanite pri Planning Center, če se vaša slavilna ekipa zanaša na Services. B1 se ne povezuje s SongSelect in ne more uvoziti vaših načrtov bogoslužij."
         },
         "pushpay": {
           "name": "Pushpay",
@@ -551,7 +551,7 @@
         },
         "tithely": {
           "name": "Tithe.ly",
-          "tagline": "Besedo brezplačno imajo oni. Mi ne vzamemo deleža.",
+          "tagline": "Brezplačno darovanje proti celotnemu paketu za $0",
           "description": "Tithe.ly je podjetje za darovanje s priloženo cerkveno programsko opremo. B1 je sistem za upravljanje cerkve, 100 % brezplačen, vključno z gostovanjem. Darovanje je vključeno. Stripe za neprofitne organizacije je 2,2 % + $0,30; »brezplačno« darovanje Tithe.ly je 2,9 % + $0,30.",
           "features": [
             {
@@ -562,7 +562,7 @@
             {
               "name": "Zbirka ljudi",
               "b1": "Vključeno",
-              "competitor": "Plačljiv sistem za upravljanje"
+              "competitor": "Osnovno brezplačno, celoten sistem za upravljanje plačljiv"
             },
             {
               "name": "Prijava na srečanja",
@@ -587,7 +587,7 @@
           ],
           "pricingB1": "$0 / mesec",
           "pricingCompetitor": "Brezplačna stran za darovanje, plačljiv sistem za upravljanje",
-          "verdict": "Tithe.ly prodaja »brezplačno« darovanje in plačljiv sistem za upravljanje cerkve. B1 je cerkvena programska oprema, vključno z gostovanjem. Stripe za neprofitne organizacije je 2,2 % + $0,30 proti »brezplačnemu« Tithe.ly po 2,9 % + $0,30. Brez plačljivega paketa za odklep ljudi, prijave na srečanja ali spletne strani."
+          "verdict": "Tithe.ly prodaja »brezplačno« darovanje in plačljiv sistem za upravljanje cerkve. B1 je cerkvena programska oprema, vključno z gostovanjem. Stripe za neprofitne organizacije je 2,2 % + $0,30 proti »brezplačnemu« Tithe.ly po 2,9 % + $0,30. Brez plačljivega paketa za odklep ljudi, prijave na srečanja ali spletne strani. Izberite Tithe.ly, če želite lastno aplikacijo svoje cerkve v trgovinah z aplikacijami."
         },
         "breeze": {
           "name": "Breeze",

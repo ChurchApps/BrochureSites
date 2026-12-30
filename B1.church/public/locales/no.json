@@ -502,7 +502,7 @@
           ],
           "pricingB1": "$0 / måned",
           "pricingCompetitor": "Gratis å starte, deretter betalte moduler",
-          "verdict": "B1 er personer, givertjeneste, innsjekk, nettsted og gudstjenesteplanlegging for $0. Ingen dyrere moduler. Drift inkludert."
+          "verdict": "B1 er personer, givertjeneste, innsjekk, nettsted og gudstjenesteplanlegging for $0. Ingen dyrere moduler. Drift inkludert. Bli hos Planning Center hvis lovsangsteamet deres er avhengig av Services. B1 kobler seg ikke til SongSelect og kan ikke importere gudstjenesteplanene deres."
         },
         "pushpay": {
           "name": "Pushpay",
@@ -551,7 +551,7 @@
         },
         "tithely": {
           "name": "Tithe.ly",
-          "tagline": "De eier ordet gratis. Vi tar ingen andel.",
+          "tagline": "Gratis giving vs hele pakken for $0",
           "description": "Tithe.ly er et givingselskap med menighetsprogramvare på siden. B1 er menighetssystemet, 100 % gratis inkludert drift. Givertjeneste er inkludert. Stripe for ideelle koster 2,2 % + $0.30; Tithe.ly «gratis» giving koster 2,9 % + $0.30.",
           "features": [
             {
@@ -562,7 +562,7 @@
             {
               "name": "Persondatabase",
               "b1": "Inkludert",
-              "competitor": "Betalt menighetssystem"
+              "competitor": "Basis er gratis, fullt menighetssystem er betalt"
             },
             {
               "name": "Innsjekk",
@@ -587,7 +587,7 @@
           ],
           "pricingB1": "$0 / måned",
           "pricingCompetitor": "Gratis givingside, betalt menighetssystem",
-          "verdict": "Tithe.ly selger gratis giving og et betalt menighetssystem. B1 er menighetsprogramvaren, inkludert drift. Stripe for ideelle koster 2,2 % + $0.30 mot Tithe.ly «gratis» til 2,9 % + $0.30. Ikke noe betalt nivå for å låse opp personer, innsjekk eller nettstedet."
+          "verdict": "Tithe.ly selger gratis giving og et betalt menighetssystem. B1 er menighetsprogramvaren, inkludert drift. Stripe for ideelle koster 2,2 % + $0.30 mot Tithe.ly «gratis» til 2,9 % + $0.30. Ikke noe betalt nivå for å låse opp personer, innsjekk eller nettstedet. Velg Tithe.ly hvis du vil ha menighetens egen app i appbutikkene."
         },
         "breeze": {
           "name": "Breeze",

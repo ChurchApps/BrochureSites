@@ -502,7 +502,7 @@
           ],
           "pricingB1": "$0 / mesiac",
           "pricingCompetitor": "Zadarmo na začiatok, potom platené moduly",
-          "verdict": "B1 sú ľudia, darovanie, check-in, web a plánovanie bohoslužieb za $0. Bez doplácania za moduly. Hosting v cene."
+          "verdict": "B1 sú ľudia, darovanie, check-in, web a plánovanie bohoslužieb za $0. Bez doplácania za moduly. Hosting v cene. Zostaňte pri Planning Center, ak sa váš tím chvál spolieha na Services. B1 sa neprepája so SongSelect a nevie importovať vaše plány bohoslužieb."
         },
         "pushpay": {
           "name": "Pushpay",
@@ -551,7 +551,7 @@
         },
         "tithely": {
           "name": "Tithe.ly",
-          "tagline": "Slovo zadarmo vlastnia oni. My si neberieme podiel.",
+          "tagline": "Bezplatné darovanie vs. celý balík za $0",
           "description": "Tithe.ly je spoločnosť zameraná na darovanie, ku ktorej patrí softvér pre zbory. B1 je systém na správu zboru, 100 % zadarmo vrátane hostingu. Darovanie je súčasťou. Stripe pre neziskové organizácie je 2,2 % + $0,30; „bezplatné“ darovanie Tithe.ly je 2,9 % + $0,30.",
           "features": [
             {
@@ -562,7 +562,7 @@
             {
               "name": "Databáza ľudí",
               "b1": "V cene",
-              "competitor": "Platený systém na správu zboru"
+              "competitor": "Základ zadarmo, plný systém na správu zboru platený"
             },
             {
               "name": "Check-in",
@@ -587,7 +587,7 @@
           ],
           "pricingB1": "$0 / mesiac",
           "pricingCompetitor": "Bezplatná stránka na darovanie, platený systém na správu zboru",
-          "verdict": "Tithe.ly predáva „bezplatné“ darovanie a platený systém na správu zboru. B1 je softvér pre zbor vrátane hostingu. Stripe pre neziskové organizácie je 2,2 % + $0,30 oproti „bezplatnému“ Tithe.ly za 2,9 % + $0,30. Žiadny platený balík na odomknutie ľudí, check-inu alebo webu."
+          "verdict": "Tithe.ly predáva „bezplatné“ darovanie a platený systém na správu zboru. B1 je softvér pre zbor vrátane hostingu. Stripe pre neziskové organizácie je 2,2 % + $0,30 oproti „bezplatnému“ Tithe.ly za 2,9 % + $0,30. Žiadny platený balík na odomknutie ľudí, check-inu alebo webu. Vyberte si Tithe.ly, ak chcete vlastnú aplikáciu svojho zboru v obchodoch s aplikáciami."
         },
         "breeze": {
           "name": "Breeze",

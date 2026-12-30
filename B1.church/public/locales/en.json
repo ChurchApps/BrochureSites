@@ -470,7 +470,7 @@
           ],
           "pricingB1": "$0 / month",
           "pricingCompetitor": "Free to start, then paid modules",
-          "verdict": "B1 is people, giving, check-in, website, and worship planning at $0. No module step-up. Hosting included."
+          "verdict": "B1 is people, giving, check-in, website, and worship planning at $0. No module step-up. Hosting included. Stay with Planning Center if your worship team relies on Services. B1 doesn't connect to SongSelect and can't import your service plans."
         },
         "pushpay": {
           "name": "Pushpay",
@@ -491,11 +491,11 @@
         },
         "tithely": {
           "name": "Tithe.ly",
-          "tagline": "They own the word free. We don't take a cut.",
+          "tagline": "Free giving vs the whole stack at $0",
           "description": "Tithe.ly is a giving company with church software attached. B1 is the ChMS, 100% free including hosting. Giving is included. Stripe nonprofit is 2.2% + $0.30; Tithe.ly \"free\" giving is 2.9% + $0.30.",
           "features": [
             { "name": "Giving", "b1": "Stripe nonprofit 2.2% + $0.30", "competitor": "Tithe.ly \"free\" 2.9% + $0.30" },
-            { "name": "People database", "b1": "Included", "competitor": "Paid ChMS" },
+            { "name": "People database", "b1": "Included", "competitor": "Basic is free, full ChMS is paid" },
             { "name": "Check-in", "b1": "Included", "competitor": "Paid add-on" },
             { "name": "Member app", "b1": "From your church site", "competitor": "Paid" },
             { "name": "Website builder", "b1": "Included", "competitor": "Paid add-on" },
@@ -503,7 +503,7 @@
           ],
           "pricingB1": "$0 / month",
           "pricingCompetitor": "Free giving page, paid ChMS",
-          "verdict": "Tithe.ly sells free giving and a paid ChMS. B1 is the church software, including hosting. Stripe nonprofit is 2.2% + $0.30 versus Tithe.ly \"free\" at 2.9% + $0.30. No paid tier to unlock people, check-in, or the website."
+          "verdict": "Tithe.ly sells free giving and a paid ChMS. B1 is the church software, including hosting. Stripe nonprofit is 2.2% + $0.30 versus Tithe.ly \"free\" at 2.9% + $0.30. No paid tier to unlock people, check-in, or the website. Pick Tithe.ly if you want your church's own app in the app stores."
         },
         "breeze": {
           "name": "Breeze",
